@@ -1,6 +1,17 @@
 [package]
-name = "program"
+name = "rust-lab"
 version = "0.1.0"
 edition = "2024"
+default-run = "hello_world"
+
+[workspace]
+members = ["basic-programming"
+	# "projects/*",
+]
+resolver = "2"
+
+[toolchain]
+channel = "stable"
+componenets = ["rustfmt", "clippy"]
 
 [dependencies]

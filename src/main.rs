@@ -13,7 +13,7 @@ fn main() {
     println!("{:#?}", arr);
     match arr.iter().max() {
         Some(m) => println!("{m}"),
-        None => println!(""),
+        None => println!(),
     }
     if let Some(n) = arr.iter().max() {
         println!("{n} in {:?}", arr);
