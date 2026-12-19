@@ -24,8 +24,8 @@
 use std::fs;
 
 fn main() {
-    let content =
-        fs::read_to_string("input_array_02.txt").expect("failed to find file or failed to read!!");
+    let content = fs::read_to_string("input-files/input_array_02.txt")
+        .expect("failed to find file or failed to read!!");
 
     let mut lines = content.lines().filter(|l| !l.trim().is_empty());
 
